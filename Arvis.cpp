@@ -9,7 +9,7 @@ Arvis::Arvis(string n)
 	name=n;
 }
 
-void Arviss::setName(string n)
+void Arvis::setName(string n)
 {
 	name=n;
 }
