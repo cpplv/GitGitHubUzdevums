@@ -1,20 +1,21 @@
 #include <iostream>
 #include "Name.h"
 #include "Andrejs.h"
-using namespace std;
+#include "Marija.h"
 
-int main()
-{
-	const int array_size = 1;
-	Name *Names[array_size];
-	
-	Andrejs a;
-	a.setName("Andrejs");
-	
-	Names[0] = &a;
-	
-	for (int i=0; i<array_size; i++)
-		Names[i]->Print();
-	
-	return 0;
+int main() {
+    Name* nameList[2];
+
+    nameList[0] = new Andrejs();
+    nameList[1] = new Marija();
+
+    for (int i = 0; i < 2; i++) {
+        nameList[i]->print();
+    }
+
+    for (int i = 0; i < 2; i++) {
+        delete nameList[i];
+    }
+
+    return 0;
 }
